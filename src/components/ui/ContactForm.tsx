@@ -26,8 +26,7 @@ function validate(values: Fields): Errors {
 /**
  * There is no backend email service wired up, so submitting opens the visitor's
  * own mail client with the message pre-filled. Nothing here claims the message
- * was delivered. To move to a provider later, replace `handleSubmit` with a
- * fetch to your endpoint.
+ * was delivered.
  */
 export function ContactForm() {
   const id = useId();
@@ -37,12 +36,12 @@ export function ContactForm() {
     message: "",
   });
   const [errors, setErrors] = useState<Errors>({});
-  const [handedOff, setHandedOff] = useState(false);
+  const [draft, setDraft] = useState("");
 
   const set = (field: keyof Fields) => (value: string) => {
     setValues((previous) => ({ ...previous, [field]: value }));
     setErrors((previous) => ({ ...previous, [field]: undefined }));
-    setHandedOff(false);
+    setDraft("");
   };
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
@@ -50,36 +49,34 @@ export function ContactForm() {
     const found = validate(values);
     setErrors(found);
     if (Object.keys(found).length > 0) {
-      const first = document.getElementById(
-        `${id}-${Object.keys(found)[0]}`,
-      );
+      const first = document.getElementById(`${id}-${Object.keys(found)[0]}`);
       first?.focus();
       return;
     }
 
     const subject = `Portfolio enquiry from ${values.name.trim()}`;
     const body = `${values.message.trim()}\n\n—\n${values.name.trim()}\n${values.email.trim()}`;
-    window.location.href = `mailto:${personal.contact.email}?subject=${encodeURIComponent(
+    const mailto = `mailto:${personal.contact.email}?subject=${encodeURIComponent(
       subject,
     )}&body=${encodeURIComponent(body)}`;
-    setHandedOff(true);
+    setDraft(mailto);
+    const link = document.createElement("a");
+    link.href = mailto;
+    link.click();
   };
 
   const fieldClass = (invalid: boolean) =>
     cn(
-      "w-full rounded-md border bg-bg-elevated px-3.5 py-3 text-[15px] text-text",
+      "w-full rounded-md border bg-bg-elevated px-3.5 py-3 text-base text-text",
       "placeholder:text-text-dim transition-colors duration-200",
       "focus:border-accent/60 focus:outline-none focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2",
-      invalid ? "border-red-400/70" : "border-line",
+      invalid ? "border-error/70" : "border-input",
     );
 
   return (
     <form noValidate onSubmit={handleSubmit} className="space-y-5">
       <div>
-        <label
-          htmlFor={`${id}-name`}
-          className="mono mb-2 block text-text-dim"
-        >
+        <label htmlFor={`${id}-name`} className="mono mb-2 block text-text-dim">
           Name
         </label>
         <input
@@ -89,23 +86,21 @@ export function ContactForm() {
           autoComplete="name"
           value={values.name}
           onChange={(event) => set("name")(event.target.value)}
+          required
           aria-invalid={Boolean(errors.name)}
           aria-describedby={errors.name ? `${id}-name-error` : undefined}
           className={fieldClass(Boolean(errors.name))}
           placeholder="Your name"
         />
         {errors.name && (
-          <p id={`${id}-name-error`} className="mt-2 text-[13px] text-red-400">
+          <p id={`${id}-name-error`} className="mt-2 text-[13px] text-error">
             {errors.name}
           </p>
         )}
       </div>
 
       <div>
-        <label
-          htmlFor={`${id}-email`}
-          className="mono mb-2 block text-text-dim"
-        >
+        <label htmlFor={`${id}-email`} className="mono mb-2 block text-text-dim">
           Email
         </label>
         <input
@@ -115,23 +110,21 @@ export function ContactForm() {
           autoComplete="email"
           value={values.email}
           onChange={(event) => set("email")(event.target.value)}
+          required
           aria-invalid={Boolean(errors.email)}
           aria-describedby={errors.email ? `${id}-email-error` : undefined}
           className={fieldClass(Boolean(errors.email))}
           placeholder="you@example.com"
         />
         {errors.email && (
-          <p id={`${id}-email-error`} className="mt-2 text-[13px] text-red-400">
+          <p id={`${id}-email-error`} className="mt-2 text-[13px] text-error">
             {errors.email}
           </p>
         )}
       </div>
 
       <div>
-        <label
-          htmlFor={`${id}-message`}
-          className="mono mb-2 block text-text-dim"
-        >
+        <label htmlFor={`${id}-message`} className="mono mb-2 block text-text-dim">
           Message
         </label>
         <textarea
@@ -140,16 +133,14 @@ export function ContactForm() {
           rows={5}
           value={values.message}
           onChange={(event) => set("message")(event.target.value)}
+          required
           aria-invalid={Boolean(errors.message)}
           aria-describedby={errors.message ? `${id}-message-error` : undefined}
           className={cn(fieldClass(Boolean(errors.message)), "resize-y")}
           placeholder="What would you like to build?"
         />
         {errors.message && (
-          <p
-            id={`${id}-message-error`}
-            className="mt-2 text-[13px] text-red-400"
-          >
+          <p id={`${id}-message-error`} className="mt-2 text-[13px] text-error">
             {errors.message}
           </p>
         )}
@@ -157,13 +148,21 @@ export function ContactForm() {
 
       <Button type="submit" className="w-full sm:w-auto">
         <Send className="size-4" aria-hidden="true" />
-        Send Message
+        Open email app
       </Button>
 
       <p aria-live="polite" className="text-[13px] leading-relaxed text-text-dim">
-        {handedOff
-          ? `Your mail client should have opened with the message ready to send to ${personal.contact.email}. If it didn't, email me directly.`
-          : "This form has no mail server behind it — sending opens your own email client with the message pre-filled."}
+        {draft ? (
+          <>
+            If your email app didn't open,{" "}
+            <a className="underline text-accent-soft" href={draft}>
+              try opening the draft again
+            </a>{" "}
+            or email {personal.contact.email} directly.
+          </>
+        ) : (
+          "Opens your email app with a draft. You can review it there before sending."
+        )}
       </p>
     </form>
   );
