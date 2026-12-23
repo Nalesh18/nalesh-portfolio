@@ -26,7 +26,7 @@ export const personal = {
    * Set `src` to null to fall back to the monogram everywhere.
    */
   photo: {
-    src: "/profile.png" as string | null,
+    src: "/profile.webp" as string | null,
     alt: "Nalesh Kumar B",
     /**
      * The source is a full-length photo, so the portrait crops in on the head
@@ -41,17 +41,5 @@ export const personal = {
   },
   /** Drop a PDF at /public/resume.pdf to enable the Resume links. */
   resumeUrl: "/resume.pdf",
-  /** Terminal visual in the hero — a domain map, not a claim of expertise level. */
-  terminal: {
-    command: "whoami",
-    identity: "nalesh@developer",
-    domains: [
-      "software development",
-      "backend",
-      "full-stack",
-      "mobile",
-      "computer vision",
-      "networking",
-    ],
-  },
+  location: "Coimbatore, India",
 } as const;

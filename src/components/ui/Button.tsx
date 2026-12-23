@@ -11,16 +11,15 @@ const base =
   "disabled:pointer-events-none disabled:opacity-45 aria-disabled:pointer-events-none aria-disabled:opacity-45";
 
 const variants: Record<Variant, string> = {
-  primary:
-    "bg-text text-bg hover:bg-white shadow-[0_1px_0_0_rgba(255,255,255,0.25)_inset]",
+  primary: "primary-action",
   secondary:
-    "border border-line-strong bg-bg-raised text-text hover:border-accent/50 hover:bg-bg-elevated",
+    "border border-line-strong bg-bg-raised/65 text-text hover:border-accent/50 hover:bg-bg-elevated",
   ghost: "text-text-muted hover:text-text hover:bg-bg-elevated",
 };
 
 const sizes: Record<Size, string> = {
-  sm: "h-9 px-3.5 text-[13px]",
-  md: "h-11 px-5 text-sm",
+  sm: "min-h-11 px-4 text-[13px]",
+  md: "min-h-12 px-5 text-sm",
 };
 
 type Common = { variant?: Variant; size?: Size; children: ReactNode };
@@ -33,16 +32,14 @@ export function Button({
   ...rest
 }: Common & ButtonHTMLAttributes<HTMLButtonElement>) {
   return (
-    <button
-      className={cn(base, variants[variant], sizes[size], className)}
-      {...rest}
-    >
+    <button className={cn(base, variants[variant], sizes[size], className)} {...rest}>
       {children}
     </button>
   );
 }
 
 export function ButtonLink({
+  href,
   variant = "primary",
   size = "md",
   className,
@@ -50,7 +47,12 @@ export function ButtonLink({
   ...rest
 }: Common & AnchorHTMLAttributes<HTMLAnchorElement>) {
   return (
-    <a className={cn(base, variants[variant], sizes[size], className)} {...rest}>
+    <a
+      href={href}
+      tabIndex={0}
+      className={cn(base, variants[variant], sizes[size], className)}
+      {...rest}
+    >
       {children}
     </a>
   );

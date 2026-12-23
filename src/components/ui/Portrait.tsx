@@ -18,13 +18,14 @@ type PortraitProps = {
   size: number;
   className?: string;
   imageClassName?: string;
+  eager?: boolean;
 };
 
 /**
  * Shows the profile photo, falling back to a monogram if the file is missing
  * or fails to load — so the layout never shows a broken image.
  */
-export function Portrait({ size, className, imageClassName }: PortraitProps) {
+export function Portrait({ size, className, imageClassName, eager = false }: PortraitProps) {
   const [failed, setFailed] = useState(false);
   const showImage = Boolean(photo.src) && !failed;
 
@@ -42,7 +43,8 @@ export function Portrait({ size, className, imageClassName }: PortraitProps) {
           width={size}
           height={size}
           decoding="async"
-          loading="lazy"
+          loading={eager ? "eager" : "lazy"}
+          fetchPriority={eager ? "high" : "auto"}
           onError={() => setFailed(true)}
           style={{
             objectPosition: photo.framing.objectPosition,

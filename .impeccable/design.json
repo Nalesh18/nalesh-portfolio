@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-23T22:10:17.960Z",
+  "title": "Design System: Nalesh Kumar B portfolio",
+  "extensions": {
+    "colorMeta": {
+      "bg": {
+        "role": "neutral",
+        "displayName": "Page charcoal",
+        "tonalRamp": [
+          "oklch(15% 0.001 262.8)",
+          "oklch(26% 0.002 262.8)",
+          "oklch(37% 0.003 262.8)",
+          "oklch(48% 0.004 262.8)",
+          "oklch(60% 0.005 262.8)",
+          "oklch(72% 0.004 262.8)",
+          "oklch(84% 0.002 262.8)",
+          "oklch(95% 0.001 262.8)"
+        ]
+      },
+      "bg-raised": {
+        "role": "neutral",
+        "displayName": "Raised charcoal",
+        "tonalRamp": [
+          "oklch(15% 0.002 258.4)",
+          "oklch(26% 0.003 258.4)",
+          "oklch(37% 0.005 258.4)",
+          "oklch(48% 0.007 258.4)",
+          "oklch(60% 0.007 258.4)",
+          "oklch(72% 0.006 258.4)",
+          "oklch(84% 0.004 258.4)",
+          "oklch(95% 0.001 258.4)"
+        ]
+      },
+      "bg-elevated": {
+        "role": "neutral",
+        "displayName": "Field charcoal",
+        "tonalRamp": [
+          "oklch(15% 0.002 255.6)",
+          "oklch(26% 0.004 255.6)",
+          "oklch(37% 0.007 255.6)",
+          "oklch(48% 0.009 255.6)",
+          "oklch(60% 0.009 255.6)",
+          "oklch(72% 0.008 255.6)",
+          "oklch(84% 0.005 255.6)",
+          "oklch(95% 0.002 255.6)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Section rule",
+        "tonalRamp": [
+          "oklch(15% 0.005 260.6)",
+          "oklch(26% 0.010 260.6)",
+          "oklch(37% 0.015 260.6)",
+          "oklch(48% 0.019 260.6)",
+          "oklch(60% 0.020 260.6)",
+          "oklch(72% 0.016 260.6)",
+          "oklch(84% 0.010 260.6)",
+          "oklch(95% 0.004 260.6)"
+        ]
+      },
+      "line-strong": {
+        "role": "neutral",
+        "displayName": "Control border",
+        "tonalRamp": [
+          "oklch(15% 0.007 260.6)",
+          "oklch(26% 0.014 260.6)",
+          "oklch(37% 0.021 260.6)",
+          "oklch(48% 0.026 260.6)",
+          "oklch(60% 0.029 260.6)",
+          "oklch(72% 0.023 260.6)",
+          "oklch(84% 0.014 260.6)",
+          "oklch(95% 0.005 260.6)"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Primary text",
+        "tonalRamp": [
+          "oklch(15% 0.002 264.5)",
+          "oklch(26% 0.003 264.5)",
+          "oklch(37% 0.004 264.5)",
+          "oklch(48% 0.005 264.5)",
+          "oklch(60% 0.006 264.5)",
+          "oklch(72% 0.005 264.5)",
+          "oklch(84% 0.003 264.5)",
+          "oklch(95% 0.001 264.5)"
+        ]
+      },
+      "text-muted": {
+        "role": "neutral",
+        "displayName": "Supporting text",
+        "tonalRamp": [
+          "oklch(15% 0.006 262.1)",
+          "oklch(26% 0.012 262.1)",
+          "oklch(37% 0.018 262.1)",
+          "oklch(48% 0.023 262.1)",
+          "oklch(60% 0.025 262.1)",
+          "oklch(72% 0.020 262.1)",
+          "oklch(84% 0.012 262.1)",
+          "oklch(95% 0.004 262.1)"
+        ]
+      },
+      "text-dim": {
+        "role": "neutral",
+        "displayName": "Metadata text",
+        "tonalRamp": [
+          "oklch(15% 0.007 256.1)",
+          "oklch(26% 0.012 256.1)",
+          "oklch(37% 0.018 256.1)",
+          "oklch(48% 0.023 256.1)",
+          "oklch(60% 0.025 256.1)",
+          "oklch(72% 0.021 256.1)",
+          "oklch(84% 0.013 256.1)",
+          "oklch(95% 0.005 256.1)"
+        ]
+      },
+      "input": {
+        "role": "neutral",
+        "displayName": "Input border",
+        "tonalRamp": [
+          "oklch(15% 0.008 258.4)",
+          "oklch(26% 0.015 258.4)",
+          "oklch(37% 0.023 258.4)",
+          "oklch(48% 0.029 258.4)",
+          "oklch(60% 0.032 258.4)",
+          "oklch(72% 0.026 258.4)",
+          "oklch(84% 0.016 258.4)",
+          "oklch(95% 0.006 258.4)"
+        ]
+      },
+      "action": {
+        "role": "primary",
+        "displayName": "Action blue",
+        "tonalRamp": [
+          "oklch(15% 0.049 263.8)",
+          "oklch(26% 0.090 263.8)",
+          "oklch(37% 0.135 263.8)",
+          "oklch(48% 0.172 263.8)",
+          "oklch(60% 0.187 263.8)",
+          "oklch(72% 0.152 263.8)",
+          "oklch(84% 0.094 263.8)",
+          "oklch(95% 0.034 263.8)"
+        ]
+      },
+      "action-hover": {
+        "role": "primary",
+        "displayName": "Action blue on hover",
+        "tonalRamp": [
+          "oklch(15% 0.049 263.7)",
+          "oklch(26% 0.090 263.7)",
+          "oklch(37% 0.135 263.7)",
+          "oklch(48% 0.173 263.7)",
+          "oklch(60% 0.188 263.7)",
+          "oklch(72% 0.152 263.7)",
+          "oklch(84% 0.094 263.7)",
+          "oklch(95% 0.034 263.7)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Focus blue",
+        "tonalRamp": [
+          "oklch(15% 0.046 264.6)",
+          "oklch(26% 0.086 264.6)",
+          "oklch(37% 0.129 264.6)",
+          "oklch(48% 0.164 264.6)",
+          "oklch(60% 0.179 264.6)",
+          "oklch(72% 0.145 264.6)",
+          "oklch(84% 0.089 264.6)",
+          "oklch(95% 0.032 264.6)"
+        ]
+      },
+      "accent-soft": {
+        "role": "primary",
+        "displayName": "Link blue",
+        "tonalRamp": [
+          "oklch(15% 0.031 266.3)",
+          "oklch(26% 0.057 266.3)",
+          "oklch(37% 0.086 266.3)",
+          "oklch(48% 0.110 266.3)",
+          "oklch(60% 0.120 266.3)",
+          "oklch(72% 0.097 266.3)",
+          "oklch(84% 0.060 266.3)",
+          "oklch(95% 0.022 266.3)"
+        ]
+      },
+      "accent-dim": {
+        "role": "primary",
+        "displayName": "Icon tint",
+        "tonalRamp": [
+          "oklch(15% 0.017 266.7)",
+          "oklch(26% 0.031 266.7)",
+          "oklch(37% 0.046 266.7)",
+          "oklch(48% 0.059 266.7)",
+          "oklch(60% 0.065 266.7)",
+          "oklch(72% 0.052 266.7)",
+          "oklch(84% 0.032 266.7)",
+          "oklch(95% 0.012 266.7)"
+        ]
+      },
+      "accent-surface": {
+        "role": "primary",
+        "displayName": "Blue surface tint",
+        "tonalRamp": [
+          "oklch(15% 0.008 262.4)",
+          "oklch(26% 0.016 262.4)",
+          "oklch(37% 0.023 262.4)",
+          "oklch(48% 0.030 262.4)",
+          "oklch(60% 0.032 262.4)",
+          "oklch(72% 0.026 262.4)",
+          "oklch(84% 0.016 262.4)",
+          "oklch(95% 0.006 262.4)"
+        ]
+      },
+      "hero-field": {
+        "role": "primary",
+        "displayName": "Portrait blue",
+        "tonalRamp": [
+          "oklch(15% 0.014 262.9)",
+          "oklch(26% 0.026 262.9)",
+          "oklch(37% 0.039 262.9)",
+          "oklch(48% 0.049 262.9)",
+          "oklch(60% 0.054 262.9)",
+          "oklch(72% 0.043 262.9)",
+          "oklch(84% 0.027 262.9)",
+          "oklch(95% 0.010 262.9)"
+        ]
+      },
+      "error": {
+        "displayName": "Validation red",
+        "tonalRamp": [
+          "oklch(15% 0.027 19.6)",
+          "oklch(26% 0.050 19.6)",
+          "oklch(37% 0.075 19.6)",
+          "oklch(48% 0.095 19.6)",
+          "oklch(60% 0.103 19.6)",
+          "oklch(72% 0.084 19.6)",
+          "oklch(84% 0.052 19.6)",
+          "oklch(95% 0.019 19.6)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Action text",
+        "tonalRamp": [
+          "oklch(15% 0.000 0)",
+          "oklch(26% 0.000 0)",
+          "oklch(37% 0.000 0)",
+          "oklch(48% 0.000 0)",
+          "oklch(60% 0.000 0)",
+          "oklch(72% 0.000 0)",
+          "oklch(84% 0.000 0)",
+          "oklch(95% 0.000 0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Name in the introductory hero."
+      },
+      "headline": {
+        "displayName": "Section heading",
+        "purpose": "Headings that introduce each portfolio section."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Section summaries and project descriptions."
+      },
+      "mono": {
+        "displayName": "Mono label",
+        "purpose": "Form labels and technical headings. Dates and tags use the same font."
+      }
+    },
+    "shadows": [
+      {
+        "name": "current-navigation",
+        "value": "inset 0 -2px var(--color-accent)",
+        "purpose": "Underline for the current link in the inline navigation."
+      }
+    ],
+    "motion": [
+      {
+        "name": "portrait-duration",
+        "value": "650ms",
+        "purpose": "The portrait settles from a 12px offset and 65% opacity on first load."
+      },
+      {
+        "name": "portrait-ease",
+        "value": "cubic-bezier(0.2, 0.75, 0.25, 1)",
+        "purpose": "Easing for the portrait entrance."
+      },
+      {
+        "name": "navigation-feedback",
+        "value": "160ms",
+        "purpose": "Navigation link color and mobile menu opacity. Also used for social controls and skill filters."
+      },
+      {
+        "name": "card-feedback",
+        "value": "180ms",
+        "purpose": "Project card border and surface changes and the engineering core chevron rotation."
+      },
+      {
+        "name": "action-feedback",
+        "value": "200ms",
+        "purpose": "Buttons and form control feedback."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "(prefers-reduced-motion: reduce)",
+        "purpose": "Disables animation, smooth scrolling and the live engineering core. Transition durations are set to 0.001ms."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact",
+        "value": "22rem"
+      },
+      {
+        "name": "narrow",
+        "value": "36rem"
+      },
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "md",
+        "value": "48rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The filled blue action leads to projects in the hero and opens the draft from the contact form.",
+      "html": "<a class=\"ds-primary-action\" href=\"#projects\">View Projects <svg aria-hidden=\"true\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 7l10 10M17 7v10H7\"/></svg></a>",
+      "css": ".ds-primary-action { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 8px; padding: 0 20px; border-radius: var(--radius-md, 8px); font: 500 14px/20px var(--font-sans, Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif); text-decoration: none; white-space: nowrap; user-select: none; transition: background-color 200ms, border-color 200ms, color 200ms, box-shadow 200ms, transform 200ms; }\n.ds-primary-action:focus-visible { outline: 2px solid var(--color-accent, #5b8cff); outline-offset: 3px; }\n.ds-primary-action:active { transform: translateY(1px); }\n.ds-primary-action[aria-disabled=\"true\"], .ds-primary-action:disabled { opacity: 0.45; pointer-events: none; }\n@media (prefers-reduced-motion: reduce) { .ds-primary-action { transition-duration: 0.001ms; } }\n.ds-primary-action { border: 1px solid transparent; background: var(--color-action, #3567dc); color: white; }\n.ds-primary-action:hover { background: var(--action-hover, #2859cd); }\n@media (width < 48rem) { .ds-primary-action { min-height: 44px; padding-inline: 0.7rem; } }"
+    },
+    {
+      "name": "Secondary action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "A bordered tonal surface identifies the résumé action.",
+      "html": "<a class=\"ds-secondary-action\" href=\"/resume.pdf\" target=\"_blank\" rel=\"noreferrer noopener\"><svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3\"/></svg> Resume</a>",
+      "css": ".ds-secondary-action { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 8px; padding: 0 20px; border-radius: var(--radius-md, 8px); font: 500 14px/20px var(--font-sans, Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif); text-decoration: none; white-space: nowrap; user-select: none; transition: background-color 200ms, border-color 200ms, color 200ms, box-shadow 200ms, transform 200ms; }\n.ds-secondary-action:focus-visible { outline: 2px solid var(--color-accent, #5b8cff); outline-offset: 3px; }\n.ds-secondary-action:active { transform: translateY(1px); }\n.ds-secondary-action[aria-disabled=\"true\"], .ds-secondary-action:disabled { opacity: 0.45; pointer-events: none; }\n@media (prefers-reduced-motion: reduce) { .ds-secondary-action { transition-duration: 0.001ms; } }\n.ds-secondary-action { border: 1px solid var(--color-line-strong, #37404f); background: color-mix(in oklab, var(--color-bg-raised, #0d0f12) 65%, transparent); color: var(--color-text, #eceef2); }\n.ds-secondary-action:hover { border-color: color-mix(in oklab, var(--color-accent, #5b8cff) 50%, transparent); background: var(--color-bg-elevated, #121519); }\n@media (width < 48rem) { .ds-secondary-action { min-height: 44px; padding-inline: 0.7rem; } }"
+    },
+    {
+      "name": "Ghost action",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "The text-first contact action gains a tonal surface on hover.",
+      "html": "<a class=\"ds-ghost-action\" href=\"#contact\">Contact Me <svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 7h10v10M7 17 17 7\"/></svg></a>",
+      "css": ".ds-ghost-action { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; gap: 8px; padding: 0 20px; border-radius: var(--radius-md, 8px); font: 500 14px/20px var(--font-sans, Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif); text-decoration: none; white-space: nowrap; user-select: none; transition: background-color 200ms, border-color 200ms, color 200ms, box-shadow 200ms, transform 200ms; }\n.ds-ghost-action:focus-visible { outline: 2px solid var(--color-accent, #5b8cff); outline-offset: 3px; }\n.ds-ghost-action:active { transform: translateY(1px); }\n.ds-ghost-action[aria-disabled=\"true\"], .ds-ghost-action:disabled { opacity: 0.45; pointer-events: none; }\n@media (prefers-reduced-motion: reduce) { .ds-ghost-action { transition-duration: 0.001ms; } }\n.ds-ghost-action { color: var(--color-text-muted, #acb5c5); }\n.ds-ghost-action:hover { color: var(--color-text, #eceef2); background: var(--color-bg-elevated, #121519); }\n@media (width < 48rem) { .ds-ghost-action { min-height: 44px; padding-inline: 0.7rem; } }"
+    },
+    {
+      "name": "Contact field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A mono label sits over the contact form’s recessed field.",
+      "html": "<label class=\"ds-field\"><span>Name</span><input name=\"name\" type=\"text\" autocomplete=\"name\" placeholder=\"Your name\" required></label>",
+      "css": ".ds-field { display: grid; width: 100%; max-width: 24rem; gap: 8px; color: var(--color-text-dim, #939ead); font: 500 12px/1.55 var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); }\n.ds-field input { box-sizing: border-box; width: 100%; padding: 12px 14px; border: 1px solid var(--color-input, #626e80); border-radius: var(--radius-md, 8px); background: var(--color-bg-elevated, #121519); color: var(--color-text, #eceef2); font: 400 16px/24px var(--font-sans, Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif); transition: color 200ms, background-color 200ms, border-color 200ms; }\n.ds-field input::placeholder { color: var(--color-text-dim, #939ead); }\n.ds-field input[aria-invalid=\"true\"] { border-color: color-mix(in oklab, var(--color-error, #fca5a5) 70%, transparent); }\n.ds-field input:focus { border-color: color-mix(in oklab, var(--color-accent, #5b8cff) 60%, transparent); outline: none; }\n.ds-field input:focus-visible { outline: 2px solid var(--color-accent, #5b8cff); outline-offset: 2px; }\n@media (prefers-reduced-motion: reduce) { .ds-field input { transition-duration: 0.001ms; } }"
+    },
+    {
+      "name": "Desktop navigation links",
+      "kind": "nav",
+      "refersTo": "primary-navigation",
+      "description": "Inline links mark the section currently in view with a blue underline.",
+      "html": "<nav class=\"ds-navigation\" aria-label=\"Primary\"><a href=\"#projects\" aria-current=\"location\">Projects</a><a href=\"#experience\">Experience</a><a href=\"#skills\">Skills</a><a href=\"#about\">About</a><a href=\"#education\">Education</a><a href=\"#certificate\">Certificates</a><a href=\"#contact\">Contact</a></nav>",
+      "css": ".ds-navigation { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(0.85rem, 1.6vw, 1.65rem); padding-inline: 0.625rem; border-bottom: 1px solid var(--color-line, #252b35); background: var(--color-bg, #08090b); }\n.ds-navigation a { display: flex; align-items: center; min-height: 79px; color: var(--color-text-muted, #acb5c5); font: 400 14px/1.5 var(--font-sans, Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif); text-decoration: none; transition: color 160ms; }\n.ds-navigation a:hover, .ds-navigation a[aria-current] { color: var(--color-accent-soft, #8fb0ff); }\n.ds-navigation a[aria-current] { box-shadow: inset 0 -2px var(--color-accent, #5b8cff); }\n.ds-navigation a:focus-visible { outline: 2px solid var(--color-accent, #5b8cff); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { .ds-navigation a { transition-duration: 0.001ms; } }"
+    },
+    {
+      "name": "Technology tag",
+      "kind": "chip",
+      "refersTo": "technology-tag",
+      "description": "A mono text label identifies a technical concept on project and skills surfaces.",
+      "html": "<span class=\"ds-technology-tag\">WebSocket</span>",
+      "css": ".ds-technology-tag { display: inline-flex; align-items: center; padding: 4px 10px; border: 1px solid var(--color-line, #252b35); border-radius: var(--radius-xs, 4px); background: var(--color-bg-raised, #0d0f12); color: var(--color-text-muted, #acb5c5); font: 400 11px/1.5 var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); letter-spacing: 0.025em; }"
+    },
+    {
+      "name": "Project card",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "The project title leads the card, followed by its technical domain, summary and technology tags.",
+      "html": "<article class=\"ds-project\" aria-labelledby=\"ds-project-title\"><div class=\"ds-project-heading\"><span class=\"ds-project-icon\"><svg aria-hidden=\"true\" width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m13.5 6.5 4 4M4 20l4.5-1 11-11a2.8 2.8 0 0 0-4-4l-11 11z\"/></svg></span><div><h3 id=\"ds-project-title\">Real Time Collaborative Canvas</h3><p class=\"ds-project-domain\">Real-time systems</p></div></div><p class=\"ds-project-description\">Real-time collaborative drawing platform where multiple people sketch on a shared canvas at the same time.</p><ul><li><span class=\"ds-technology-tag\">WebSocket</span></li><li><span class=\"ds-technology-tag\">Real-time collaboration</span></li><li><span class=\"ds-technology-tag\">Server-side state management</span></li></ul><button type=\"button\" class=\"ds-project-link\" aria-haspopup=\"dialog\">View case study <svg aria-hidden=\"true\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 7h10v10M7 17 17 7\"/></svg></button></article>",
+      "css": ".ds-project { position: relative; display: flex; flex-direction: column; align-items: flex-start; max-width: 34rem; padding: clamp(1.15rem, 2.45vw, 1.85rem); border: 1px solid var(--color-line, #252b35); border-radius: var(--radius-lg, 14px); background: var(--color-bg-raised, #0d0f12); color: var(--color-text, #eceef2); font: 400 16px/1.6 var(--font-sans, Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif); transition: border-color 180ms, background-color 180ms; }\n.ds-project:hover, .ds-project:focus-within { border-color: color-mix(in oklab, var(--color-accent, #5b8cff) 64%, var(--color-line, #252b35)); background: color-mix(in oklab, var(--accent-surface, #101827) 42%, var(--color-bg-raised, #0d0f12)); }\n.ds-project-heading { display: flex; align-items: flex-start; gap: 0.75rem; }\n.ds-project-domain { margin: 0.25rem 0 0; color: var(--color-accent-soft, #8fb0ff); font-size: 0.85rem; font-weight: 550; }\n.ds-project-icon { display: grid; flex: none; width: 2.5rem; height: 2.5rem; place-items: center; border-radius: var(--radius-md, 8px); background: var(--color-accent-dim, #1e2b4d); color: var(--color-accent-soft, #8fb0ff); }\n.ds-project h3 { margin: 0; font-size: clamp(1.2rem, 2.3vw, 1.55rem); font-weight: 650; line-height: 1.25; letter-spacing: -0.025em; }\n.ds-project-description { margin: 0.6rem 0 1.1rem; color: var(--color-text-muted, #acb5c5); }\n.ds-project ul { display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0; padding: 0; list-style: none; }\n.ds-technology-tag { display: inline-flex; align-items: center; padding: 4px 10px; border: 1px solid var(--color-line, #252b35); border-radius: var(--radius-xs, 4px); background: var(--color-bg-raised, #0d0f12); color: var(--color-text-muted, #acb5c5); font: 400 11px/1.5 var(--font-mono, \"JetBrains Mono\", ui-monospace, monospace); letter-spacing: 0.025em; }\n.ds-project-link { display: inline-flex; align-items: center; min-height: 44px; gap: 0.45rem; margin-top: auto; padding: 0.5rem 0 0; border: 0; background: transparent; color: var(--color-accent-soft, #8fb0ff); font: 600 14px/1.5 var(--font-sans, Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif); cursor: pointer; }\n.ds-project-link::after { position: absolute; inset: 0; border-radius: var(--radius-lg, 14px); content: \"\"; }\n.ds-project-link:hover { text-decoration: underline; }\n.ds-project-link:focus-visible { outline: none; }\n.ds-project-link:focus-visible::after { outline: 2px solid var(--color-accent, #5b8cff); outline-offset: 3px; }\n@media (prefers-reduced-motion: reduce) { .ds-project { transition-duration: 0.001ms; } }"
+    },
+    {
+      "name": "Engineering core disclosure",
+      "kind": "custom",
+      "refersTo": "core-disclosure",
+      "description": "The About section houses the optional engineering core behind a compact disclosure.",
+      "html": "<div class=\"ds-core-disclosure\"><button type=\"button\" aria-expanded=\"false\"><svg aria-hidden=\"true\" width=\"19\" height=\"19\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22V12M3.3 7 12 12l8.7-5M7.5 4.3l9 5.2M21 8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7z\"/></svg> Explore the 3D engineering core <svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"m6 9 6 6 6-6\"/></svg></button></div>",
+      "css": ".ds-core-disclosure { max-width: 44rem; border: 1px solid var(--color-line, #252b35); border-radius: var(--radius-lg, 14px); background: var(--color-bg-raised, #0d0f12); }\n.ds-core-disclosure button { display: flex; width: 100%; min-height: 3.2rem; align-items: center; gap: 0.65rem; padding: 0.6rem 1rem; border: 0; border-radius: inherit; background: transparent; color: var(--color-accent-soft, #8fb0ff); font: 400 16px/1.5 var(--font-sans, Inter, ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif); text-align: start; cursor: pointer; }\n.ds-core-disclosure button:hover { background: var(--color-bg-elevated, #121519); }\n.ds-core-disclosure button:focus-visible { outline: 2px solid var(--color-accent, #5b8cff); outline-offset: 3px; }\n.ds-core-disclosure svg { flex: none; }\n.ds-core-disclosure svg:last-child { margin-inline-start: auto; transition: rotate 180ms; }\n.ds-core-disclosure [aria-expanded=\"true\"] svg:last-child { rotate: 180deg; }\n@media (prefers-reduced-motion: reduce) { .ds-core-disclosure svg:last-child { transition-duration: 0.001ms; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "A portrait-led developer portfolio",
+    "overview": "The opening introduces Nalesh alongside his portrait. It links directly to his projects, résumé and contact details. The projects grid leads into professional experience, skills and background before the contact section.",
+    "keyCharacteristics": [
+      "Inset portrait beside a left-aligned introduction.",
+      "Charcoal surfaces with blue actions and focus states.",
+      "Project cards and ruled lists for experience and education."
+    ],
+    "rules": [],
+    "dos": [],
+    "donts": []
+  }
+}
